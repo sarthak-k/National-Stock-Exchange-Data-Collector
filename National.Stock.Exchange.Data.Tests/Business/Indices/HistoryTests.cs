@@ -2,6 +2,7 @@
 using National.Stock.Exchange.Data.Business.Indices;
 using National.Stock.Exchange.Data.Shared.Model.Request;
 using National.Stock.Exchange.Data.Shared.Representation.Indices;
+using Index = National.Stock.Exchange.Data.Shared.Representation.Indices.Index;
 using Xunit;
 
 namespace National.Stock.Exchange.Data.Tests.Business.Indices
