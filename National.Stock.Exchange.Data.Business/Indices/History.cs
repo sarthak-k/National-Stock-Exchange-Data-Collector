@@ -5,6 +5,7 @@ using System.Net;
 using HtmlAgilityPack;
 using National.Stock.Exchange.Data.Shared.Model.Request;
 using National.Stock.Exchange.Data.Shared.Model.View;
+using Index = National.Stock.Exchange.Data.Shared.Model.View.Index;
 
 namespace National.Stock.Exchange.Data.Business.Indices
 {
